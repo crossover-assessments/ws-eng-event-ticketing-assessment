@@ -11,7 +11,7 @@ const ASSESSMENT_TYPE = 'event-ticketing';
 const ASSESSMENT_VERSION = 'v1';
 const ASSESSMENT_BRANCH = 'rwa/feature-development-v1';
 const API_URL = 'iyuja327ulc6hq3xsypufut7bh0lygdq.ynzoqn-hey.hf-rnfg-1.ba.njf';
-const REPO_GIT_URL = 'https://github.com/trilogy-group/ws-eng-event-ticketing-assessment.git';
+const REPO_GIT_URL = 'https://github.com/crossover-assessments/ws-eng-event-ticketing-assessment.git';
 
 if (process.argv.length !== 3) {
   console.error('❌ Please use the command from the instructions to submit!');
